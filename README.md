@@ -38,7 +38,7 @@ A análise exploratória teve como objetivo comparar clientes que **cancelaram**
 - A maior parte dos cancelamentos ocorre nos primeiros meses de contrato, especialmente antes dos 15 meses.
 - Após aproximadamente 20 meses, a taxa de churn cai de forma expressiva.
 
-**🔎  Insight::**  
+**🔎  Insight:**  
 O risco de cancelamento é muito mais alto no início do relacionamento com o cliente.
 
 #### 📌 Implicação prática:
